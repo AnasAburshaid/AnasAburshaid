@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Anas Aburshaid
+#  Hi, I'm Anas Aburshaid
 
 ### Backend .NET Developer | Software Engineering Graduate
 
