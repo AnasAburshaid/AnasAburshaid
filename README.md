@@ -1,185 +1,150 @@
-#  Hi, I'm Anas Aburshaid
+# Anas Aburshaid
 
-### Backend .NET Developer | Software Engineering Graduate
+### Software Engineer | Backend Development | .NET, Python & AI Applications
 
-I am a Software Engineering graduate focused on backend development using **C#, ASP.NET Core, .NET, and SQL**.
+Software Engineering graduate focused on backend development with C#/ASP.NET Core and Python/FastAPI. I build full-stack, cloud-deployed applications and integrate AI capabilities, including LLM-powered agents with tool calling and human-in-the-loop workflows.
 
-I enjoy building database-driven applications, implementing business rules and system workflows, and organizing code with clear separation of concerns. Through my projects, I have gained practical experience with relational databases, object-oriented programming, layered architecture, backend problem-solving, and RESTful API development.
+I'm interested in backend architecture, API development, database design, and building practical AI-powered applications.
 
-📍 **Amman, Jordan**
+**Location:** Amman, Jordan
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anas%20Aburshaid-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/anas-aburshaid-950192367/)
-[![GitHub](https://img.shields.io/badge/GitHub-AnasAburshaid-black?style=flat&logo=github)](https://github.com/AnasAburshaid)
-[![Email](https://img.shields.io/badge/Email-anasaburshaid%40gmail.com-red?style=flat&logo=gmail)](mailto:anasaburshaid@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/anas-aburshaid-950192367/) · [Email](mailto:anasaburshaid@gmail.com)
 
 ---
 
-## 🚀 About Me
+## Featured Projects
 
-- 🎓 Software Engineering graduate from Al-Balqa Applied University
-- 💻 Focused on backend development with C# and .NET
-- 🌐 Building RESTful APIs using ASP.NET Core
-- 🗄 Interested in relational databases and database-driven systems
-- 🧠 Strong foundation in object-oriented programming, data structures, and algorithms
-- 🏗 Interested in modular design, separation of concerns, and maintainable code
-- 📚 Currently strengthening my Entity Framework Core and ASP.NET Core skills
-- 🔎 Seeking opportunities as a Junior Backend .NET Developer
+### Stockly — Full-Stack Inventory Management System
 
----
+[GitHub Repository](https://github.com/AnasAburshaid/Stockly) · [Live Demo](https://lively-rock-0fea8bc10.6.azurestaticapps.net)
 
-# 📌 Featured Projects
+A multi-warehouse inventory management platform built to handle inventory operations, procurement, sales, and business workflows.
 
-## 📦 Inventory & Warehouse Management API — Currently Building
+**Key Features**
+- Implemented transaction-safe inventory operations using an append-only stock ledger and SQL Server application locks.
+- Developed idempotent purchase receiving and sales fulfillment workflows.
+- Implemented warehouse-scoped authentication and authorization.
+- Integrated an OpenRouter-powered AI assistant with 11 server-side tools.
+- Added human-approved AI-generated purchase and sales order proposals.
+- Deployed using Docker, GitHub Actions, and Microsoft Azure.
 
-A backend portfolio project designed to model real inventory and warehouse operations using ASP.NET Core, Entity Framework Core, and SQL Server.
+**Tech Stack:** C#, ASP.NET Core 8, Entity Framework Core, SQL Server, React, TypeScript, Docker, Azure, OpenRouter.
 
-The project focuses on implementing business rules, database relationships, stock workflows, authorization, maintainable architecture, and API design.
+### Masar — AI-Powered Learning Platform
 
-### Current Scope
+[GitHub Repository](https://github.com/AnasAburshaid/masar)
 
-- Products, categories, and warehouses
-- User-to-warehouse assignments
-- Purchase and sales orders
-- Stock receiving, reservation, transfer, adjustment, and fulfillment
-- Stock movement history
-- Available stock calculations
-- Low-stock reporting
-- Pagination, filtering, sorting, and searching
-- Business-rule and input validation
+A full-stack learning platform that helps developers organize learning journeys, track progress, and interact with an AI-powered mentor.
 
-### Architecture and Technical Direction
+**Key Features**
+- Designed the application using Clean Architecture and separated domain, application, infrastructure, and presentation responsibilities.
+- Implemented JWT authentication and per-user data isolation.
+- Developed an AI mentor with LLM integration, tool calling, and conversation context management.
+- Implemented document-grounded roadmap generation and human-in-the-loop action approvals.
+- Developed AI-generated assessments and adaptive learning workflows using FSRS-based spaced repetition.
+- Built a web frontend integrated with the FastAPI backend.
 
-- ASP.NET Core Web API
-- Entity Framework Core
-- SQL Server
-- Layered solution structure
-- Dependency Injection
-- RESTful API design
-- Authentication and role-based authorization
-- Validation, logging, and exception handling
-- Unit and integration testing
+**Tech Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Next.js, React, TypeScript, Tailwind CSS, OpenRouter.
 
-> Some features and technologies are being implemented gradually as the project develops.
+### DVLD — Driving License Management System
 
-**Tech Stack**
+A database-driven desktop application simulating driving license and vehicle licensing department operations.
 
-`C#` • `ASP.NET Core Web API` • `Entity Framework Core` • `SQL Server`
+**Key Features**
+- Designed and integrated a 14-table relational SQL Server database.
+- Applied 3-Tier Architecture, separating presentation, business logic, and data access.
+- Implemented license issuance, renewal, replacement, detention, and release workflows.
+- Developed eye, written, and practical test workflows.
+- Implemented appointment scheduling, validation rules, fee tracking, and license management.
 
----
+**Tech Stack:** C#, .NET, Windows Forms, ADO.NET, SQL Server.
 
-## 🚗 DVLD — Driving & Vehicle License Department System
+### Smart Integrated University System — Graduation Project
 
-A database-driven desktop application that simulates the workflows of a driving and vehicle licensing department.
+A university management platform developed as part of a three-person graduation project. I primarily contributed to backend development.
 
-The project was developed independently using C#, Windows Forms, ADO.NET, SQL Server, and a 3-tier architecture.
+**Key Features**
+- Developed and documented more than 10 RESTful API endpoints.
+- Implemented authentication and role-based workflows for students, instructors, and administrators.
+- Developed course registration, capacity validation, and academic management operations.
+- Implemented GPA calculations, grading, attendance, and transcript functionality.
+- Developed course recommendation logic based on prerequisites, course capacity, and credit-hour limits.
+- Integrated the backend with a React and TypeScript frontend.
 
-### Key Implementations
-
-- Designed and integrated a 14-table relational SQL Server database
-- Separated presentation, business logic, and data access responsibilities
-- Implemented license issuance, renewal, replacement, detention, and release
-- Implemented eye, written, and practical test workflows
-- Added test appointment scheduling and appointment locking
-- Enforced application prerequisites and test-result validation
-- Implemented fee tracking, license status rules, and user management
-
-**Tech Stack**
-
-`C#` • `.NET` • `Windows Forms` • `ADO.NET` • `SQL Server` • `3-Tier Architecture`
+**Tech Stack:** C++, Drogon Framework, SQLite, React, TypeScript, REST APIs.
 
 ---
 
-## 🎓 Smart Integrated University System
+## Experience
 
-A university management platform developed as my graduation project for students, instructors, and administrators.
+### Adaptive Tech Soft (ATS)
 
-I contributed primarily to backend development using C++, Drogon, and SQLite.
+**Software Engineering Trainee** | October 2026 – December 2026
 
-### Key Implementations
+- Developed web application features using Java, JSF, PrimeFaces, and XHTML/CSS.
+- Implemented application logic using JSF Backing Beans and database operations through the DAO layer.
+- Implemented Oracle Database CRUD operations using JDBC and prepared statements.
 
-- Developed and documented more than 10 RESTful API endpoints
-- Implemented authentication and role-based workflows
-- Built student, instructor, and administrator operations
-- Implemented course registration and capacity validation
-- Developed GPA and cumulative GPA calculations
-- Implemented grading, attendance, transcripts, and academic services
-- Built course recommendation logic based on prerequisites, course capacity, credit-hour limits, and future course unlocks
-- Integrated the backend with a React and TypeScript frontend
+**Software Engineering Intern** | March 2026 – June 2026
 
-**Tech Stack**
-
-`C++` • `Drogon Framework` • `SQLite` • `REST APIs` • `React` • `TypeScript`
+- Completed a three-month corporate internship as part of a mandatory university practicum.
+- Applied Oracle SQL and relational database concepts through data retrieval, filtering, joins, and database operations.
 
 ---
 
-## 🏦 Bank Management System
+## Technical Skills
 
-A modular console-based banking application developed to practice object-oriented programming, business logic, data persistence, and access control.
+**Programming Languages**
+- C#, Python, Java, TypeScript, SQL, C++
 
-### Key Implementations
+**Backend Development**
+- ASP.NET Core, FastAPI, RESTful APIs, JSF, Entity Framework Core, SQLAlchemy, JDBC, ADO.NET
 
-- Client and user account management
-- Persistent file-based data storage
-- Deposits, withdrawals, and balance updates
-- Currency exchange operations
-- Input validation and transaction rules
-- Role-based access control using bitmask permissions
+**AI Engineering**
+- LLM Integration, AI Agents, Tool Calling, Prompt Engineering, Conversation Context Management, Structured AI Outputs, Human-in-the-Loop Workflows
 
-**Tech Stack**
+**Frontend Development**
+- React, Next.js, TypeScript, Tailwind CSS, PrimeFaces, XHTML
 
-`C++` • `Object-Oriented Programming` • `File Handling` • `Bitmask Permissions`
+**Databases**
+- Microsoft SQL Server, PostgreSQL, SQLite, Oracle Database
 
----
+**Architecture & Design**
+- Clean Architecture, 3-Tier Architecture, Object-Oriented Programming, Layered Architecture, Separation of Concerns
 
-# 💻 Technical Skills
-
-## Languages
-
-`C#` • `C++` • `SQL`
-
-## .NET and Backend
-
-`ASP.NET Core Web API` • `.NET` • `Entity Framework Core` • `ADO.NET` • `RESTful APIs` • `Windows Forms`
-
-## Software Development
-
-`Object-Oriented Programming` • `Data Structures and Algorithms` • `Separation of Concerns` • `Modular Design` • `3-Tier Architecture`
-
-## Databases
-
-`Microsoft SQL Server` • `SQLite` • `Oracle SQL` • `Relational Database Design`
-
-## Tools
-
-`Visual Studio` • `Git` • `GitHub` • `Postman` • `Swagger / OpenAPI` • `SQL Server Management Studio`
+**DevOps & Testing**
+- Docker, Microsoft Azure, GitHub Actions, CI/CD, Git, Postman, Swagger/OpenAPI, xUnit, Python unittest, API and Integration Testing
 
 ---
 
-# 🌱 Currently Learning and Practicing
+## Education
 
-- Entity Framework Core
-- ASP.NET Core authentication and authorization
-- ASP.NET Identity and JWT authentication
-- Clean Architecture concepts
-- CQRS and MediatR
-- FluentValidation and AutoMapper
-- Backend testing
-- Structured logging and exception handling
-- Database performance and query optimization
-- Production-oriented API development
+**Al-Balqa Applied University**
+
+Bachelor of Science in Software Engineering
+
+October 2022 – June 2026
 
 ---
 
-# 🎯 Career Goal
+## Currently Learning
 
-My goal is to grow into a skilled Backend .NET Engineer who can design maintainable, reliable, and efficient backend systems.
-
-I am currently seeking a junior backend development opportunity where I can contribute my programming fundamentals, project experience, and willingness to learn while gaining professional software development experience.
+- Advanced ASP.NET Core and Entity Framework Core
+- Backend authentication and authorization patterns
+- Backend testing and software quality practices
+- Production-oriented AI application development
+- Retrieval-Augmented Generation (RAG) and vector search
 
 ---
 
-# 📫 Contact Me
+## Career Interests
 
-- 📧 **Email:** [anasaburshaid@gmail.com](mailto:anasaburshaid@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/anas-aburshaid-950192367](https://www.linkedin.com/in/anas-aburshaid-950192367/)
-- 💻 **GitHub:** [github.com/AnasAburshaid](https://github.com/AnasAburshaid)
+I'm interested in opportunities involving:
+
+- Backend Software Engineering
+- .NET Backend Development
+- Python and FastAPI Development
+- AI Application Engineering
+- Agentic AI and LLM-powered applications
+
+I'm always interested in collaborating on meaningful software projects and learning from experienced engineering teams.
