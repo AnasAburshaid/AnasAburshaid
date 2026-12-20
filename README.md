@@ -1,95 +1,79 @@
 # Anas Aburshaid
 
-**Backend software engineer** | C# / ASP.NET Core and Python / FastAPI | Amman, Jordan
+**Backend Software Engineer** | C# / ASP.NET Core · Python / FastAPI | Amman, Jordan
 
-I build backend systems and the AI features that sit on top of them. My two main projects are a deployed multi-warehouse inventory platform with a tool-calling AI assistant (Stockly) and an AI learning platform with a mentor agent (Masar). In both, the AI can only propose actions. A human approves them before anything is written.
+I build backend systems and the AI features that sit on top of them. My main projects include a deployed multi-warehouse inventory platform with a tool-calling AI assistant (Stockly) and an AI-powered learning platform with a mentor agent (Masar). Both use human approval for AI-proposed actions that modify application data.
 
-[Email](mailto:anasaburshaid@gmail.com) | [LinkedIn](https://www.linkedin.com/in/anas-aburshaid-950192367/)
+[Email](mailto:anasaburshaid@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anas-aburshaid-950192367/)
 
-Open to junior backend roles: .NET, Python/FastAPI, and AI application engineering.
+Open to junior backend roles in .NET, Python/FastAPI, and AI application engineering.
 
 ---
 
-## Selected Work
+## Selected Projects
 
-### Stockly: multi-warehouse inventory platform
+### Stockly — Multi-Warehouse Inventory Platform
 
-[Repository](https://github.com/AnasAburshaid/Stockly) | [Live demo](https://lively-rock-0fea8bc10.6.azurestaticapps.net)
+[Repository](https://github.com/AnasAburshaid/Stockly) · [Live Demo](https://lively-rock-0fea8bc10.6.azurestaticapps.net)
 
-Handles inventory, procurement, and sales across multiple warehouses. The core problem was keeping stock correct under concurrent writes, so stock is never stored as a mutable number.
+A full-stack inventory platform covering warehouse operations, procurement, and sales.
 
-- **Append-only stock ledger.** Stock on hand is derived from ledger entries, and writes are serialized with SQL Server application locks.
-- **Idempotent workflows.** Purchase receiving and sales fulfillment can be retried safely without double-counting stock.
-- **Warehouse-scoped authorization.** Users only see and change data for warehouses they are assigned to.
-- **AI assistant with 11 server-side tools** (OpenRouter). It can draft purchase and sales order proposals, but a user must approve each one before it is created.
-- **Shipped, not just built.** Containerized with Docker, deployed on Azure, with CI through GitHub Actions.
+- **Inventory consistency:** Append-only stock ledger with balances derived from ledger entries and SQL Server application locks for concurrent operations.
+- **Reliable workflows:** Idempotent purchase receiving and sales fulfillment to prevent duplicate stock movements.
+- **Access control:** Warehouse-scoped authorization.
+- **AI integration:** OpenRouter-powered assistant with 11 server-side tools. Purchase and sales order proposals require explicit human approval before execution.
+- **Deployment:** Docker, Azure, and GitHub Actions CI/CD.
 
-`C#` `ASP.NET Core 8` `Entity Framework Core` `SQL Server` `React` `TypeScript` `Docker` `Azure`
+`C#` `ASP.NET Core 8` `EF Core` `SQL Server` `React` `TypeScript` `Docker` `Azure`
 
-### Masar: AI-powered learning platform
+### Masar — AI-Powered Learning Platform
 
 [Repository](https://github.com/AnasAburshaid/masar)
 
-Helps developers plan learning roadmaps, track progress, and work with an AI mentor that knows their context.
+A learning platform that helps developers build learning roadmaps, track progress, and interact with an AI mentor.
 
-- **Clean Architecture** with separate domain, application, infrastructure, and presentation layers.
-- **AI mentor** with tool calling and conversation context management. Actions that change user data go through human-in-the-loop approval.
-- **Document-grounded roadmap generation** from the learner's own material.
-- **Adaptive review** using FSRS-based spaced repetition, with AI-generated assessments.
-- JWT authentication with per-user data isolation.
+- **Architecture:** Clean Architecture with separate domain, application, infrastructure, and presentation layers.
+- **AI mentor:** LLM integration, tool calling, and conversation context management.
+- **Document processing:** Generates learning roadmaps grounded in user-provided documents.
+- **Human approval:** AI-proposed actions that modify user data require approval.
+- **Adaptive learning:** FSRS-based spaced repetition with AI-generated assessments.
+- **Security:** JWT authentication and per-user data isolation.
 
-`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Next.js` `TypeScript` `Tailwind CSS`
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Next.js` `React` `TypeScript` `OpenRouter`
 
-### DVLD: driving license management system
+### Other Projects
 
-A desktop application that models the workflows of a driving license department: issuance, renewal, replacement, detention, release, and the full test and appointment cycle.
-
-- 14-table relational SQL Server schema with validation rules and fee tracking.
-- 3-tier architecture separating presentation, business logic, and data access.
-
-`C#` `.NET` `Windows Forms` `ADO.NET` `SQL Server`
-
-### Smart Integrated University System: graduation project
-
-A university management platform built by a team of three. I owned the backend.
-
-- 10+ documented REST endpoints with role-based workflows for students, instructors, and administrators.
-- Course registration with capacity validation, GPA calculation, grading, attendance, and transcripts.
-- Course recommendation logic based on prerequisites, seat capacity, and credit-hour limits.
-
-`C++` `Drogon` `SQLite` `React` `TypeScript`
+- **[DVLD](https://github.com/AnasAburshaid/DVLD-Project)** — Driving license management system built with C#, .NET, Windows Forms, ADO.NET, and a 14-table SQL Server database using 3-Tier Architecture.
+- **Smart Integrated University System** — Graduation project developed in a three-person team. Contributed to backend development, delivering 10+ REST API endpoints using C++, Drogon, and SQLite.
 
 ---
 
 ## Experience
 
-**Software Engineering Trainee, Adaptive Tech Soft (ATS)** | Oct 2026 - Dec 2026
-Built web application features in Java with JSF and PrimeFaces. Implemented backing beans, a DAO layer, and Oracle CRUD operations through JDBC prepared statements.
+**Adaptive Tech Soft (ATS)**
 
-**Software Engineering Intern, Adaptive Tech Soft (ATS)** | Mar 2026 - Jun 2026
-Three-month corporate internship. Worked on Oracle SQL: data retrieval, filtering, joins, and database operations.
-
----
-
-## Core Stack
-
-| Area | Tools |
-| :--- | :--- |
-| Languages | C#, Python, TypeScript, SQL, Java, C++ |
-| Backend | ASP.NET Core, FastAPI, Entity Framework Core, SQLAlchemy, REST APIs |
-| Data | SQL Server, PostgreSQL, SQLite, Oracle |
-| AI | LLM integration, tool calling, structured outputs, human-in-the-loop design |
-| Delivery | Docker, Azure, GitHub Actions, Git, xUnit |
+- Software Engineering Trainee (Oct–Dec 2026): Java, JSF, PrimeFaces, JDBC, Oracle CRUD operations.
+- Software Engineering Intern (Mar–Jun 2026): Oracle SQL and relational database development.
 
 ---
 
-## Currently Building and Learning
+## Technical Stack
 
-- Advanced ASP.NET Core and EF Core, with a focus on authentication, authorization, and testing
-- Retrieval-Augmented Generation (RAG) and vector search for production AI features
+| Area | Technologies |
+|---|---|
+| Languages | C#, Python, Java, TypeScript, SQL, C++ |
+| Backend | ASP.NET Core, FastAPI, EF Core, SQLAlchemy, REST APIs |
+| Databases | SQL Server, PostgreSQL, SQLite, Oracle |
+| AI | LLM Integration, AI Agents, Tool Calling, Human-in-the-Loop Workflows |
+| Frontend | React, Next.js, Tailwind CSS |
+| Tools & Delivery | Docker, Azure, GitHub Actions, Git, Postman, xUnit |
 
 ---
 
 ## Education
 
-**B.Sc. Software Engineering**, Al-Balqa Applied University | 2022 - 2026
+**B.Sc. in Software Engineering** — Al-Balqa Applied University | 2022–2026
+
+## Current Focus
+
+Deepening my backend engineering skills and learning RAG, embeddings, and vector search for AI-powered applications.
