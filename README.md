@@ -1,150 +1,95 @@
 # Anas Aburshaid
 
-### Software Engineer | Backend Development | .NET, Python & AI Applications
+**Backend software engineer** | C# / ASP.NET Core and Python / FastAPI | Amman, Jordan
 
-Software Engineering graduate focused on backend development with C#/ASP.NET Core and Python/FastAPI. I build full-stack, cloud-deployed applications and integrate AI capabilities, including LLM-powered agents with tool calling and human-in-the-loop workflows.
+I build backend systems and the AI features that sit on top of them. My two main projects are a deployed multi-warehouse inventory platform with a tool-calling AI assistant (Stockly) and an AI learning platform with a mentor agent (Masar). In both, the AI can only propose actions. A human approves them before anything is written.
 
-I'm interested in backend architecture, API development, database design, and building practical AI-powered applications.
+[Email](mailto:anasaburshaid@gmail.com) | [LinkedIn](https://www.linkedin.com/in/anas-aburshaid-950192367/)
 
-**Location:** Amman, Jordan
-
-[LinkedIn](https://www.linkedin.com/in/anas-aburshaid-950192367/) · [Email](mailto:anasaburshaid@gmail.com)
+Open to junior backend roles: .NET, Python/FastAPI, and AI application engineering.
 
 ---
 
-## Featured Projects
+## Selected Work
 
-### Stockly — Full-Stack Inventory Management System
+### Stockly: multi-warehouse inventory platform
 
-[GitHub Repository](https://github.com/AnasAburshaid/Stockly) · [Live Demo](https://lively-rock-0fea8bc10.6.azurestaticapps.net)
+[Repository](https://github.com/AnasAburshaid/Stockly) | [Live demo](https://lively-rock-0fea8bc10.6.azurestaticapps.net)
 
-A multi-warehouse inventory management platform built to handle inventory operations, procurement, sales, and business workflows.
+Handles inventory, procurement, and sales across multiple warehouses. The core problem was keeping stock correct under concurrent writes, so stock is never stored as a mutable number.
 
-**Key Features**
-- Implemented transaction-safe inventory operations using an append-only stock ledger and SQL Server application locks.
-- Developed idempotent purchase receiving and sales fulfillment workflows.
-- Implemented warehouse-scoped authentication and authorization.
-- Integrated an OpenRouter-powered AI assistant with 11 server-side tools.
-- Added human-approved AI-generated purchase and sales order proposals.
-- Deployed using Docker, GitHub Actions, and Microsoft Azure.
+- **Append-only stock ledger.** Stock on hand is derived from ledger entries, and writes are serialized with SQL Server application locks.
+- **Idempotent workflows.** Purchase receiving and sales fulfillment can be retried safely without double-counting stock.
+- **Warehouse-scoped authorization.** Users only see and change data for warehouses they are assigned to.
+- **AI assistant with 11 server-side tools** (OpenRouter). It can draft purchase and sales order proposals, but a user must approve each one before it is created.
+- **Shipped, not just built.** Containerized with Docker, deployed on Azure, with CI through GitHub Actions.
 
-**Tech Stack:** C#, ASP.NET Core 8, Entity Framework Core, SQL Server, React, TypeScript, Docker, Azure, OpenRouter.
+`C#` `ASP.NET Core 8` `Entity Framework Core` `SQL Server` `React` `TypeScript` `Docker` `Azure`
 
-### Masar — AI-Powered Learning Platform
+### Masar: AI-powered learning platform
 
-[GitHub Repository](https://github.com/AnasAburshaid/masar)
+[Repository](https://github.com/AnasAburshaid/masar)
 
-A full-stack learning platform that helps developers organize learning journeys, track progress, and interact with an AI-powered mentor.
+Helps developers plan learning roadmaps, track progress, and work with an AI mentor that knows their context.
 
-**Key Features**
-- Designed the application using Clean Architecture and separated domain, application, infrastructure, and presentation responsibilities.
-- Implemented JWT authentication and per-user data isolation.
-- Developed an AI mentor with LLM integration, tool calling, and conversation context management.
-- Implemented document-grounded roadmap generation and human-in-the-loop action approvals.
-- Developed AI-generated assessments and adaptive learning workflows using FSRS-based spaced repetition.
-- Built a web frontend integrated with the FastAPI backend.
+- **Clean Architecture** with separate domain, application, infrastructure, and presentation layers.
+- **AI mentor** with tool calling and conversation context management. Actions that change user data go through human-in-the-loop approval.
+- **Document-grounded roadmap generation** from the learner's own material.
+- **Adaptive review** using FSRS-based spaced repetition, with AI-generated assessments.
+- JWT authentication with per-user data isolation.
 
-**Tech Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Next.js, React, TypeScript, Tailwind CSS, OpenRouter.
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Next.js` `TypeScript` `Tailwind CSS`
 
-### DVLD — Driving License Management System
+### DVLD: driving license management system
 
-A database-driven desktop application simulating driving license and vehicle licensing department operations.
+A desktop application that models the workflows of a driving license department: issuance, renewal, replacement, detention, release, and the full test and appointment cycle.
 
-**Key Features**
-- Designed and integrated a 14-table relational SQL Server database.
-- Applied 3-Tier Architecture, separating presentation, business logic, and data access.
-- Implemented license issuance, renewal, replacement, detention, and release workflows.
-- Developed eye, written, and practical test workflows.
-- Implemented appointment scheduling, validation rules, fee tracking, and license management.
+- 14-table relational SQL Server schema with validation rules and fee tracking.
+- 3-tier architecture separating presentation, business logic, and data access.
 
-**Tech Stack:** C#, .NET, Windows Forms, ADO.NET, SQL Server.
+`C#` `.NET` `Windows Forms` `ADO.NET` `SQL Server`
 
-### Smart Integrated University System — Graduation Project
+### Smart Integrated University System: graduation project
 
-A university management platform developed as part of a three-person graduation project. I primarily contributed to backend development.
+A university management platform built by a team of three. I owned the backend.
 
-**Key Features**
-- Developed and documented more than 10 RESTful API endpoints.
-- Implemented authentication and role-based workflows for students, instructors, and administrators.
-- Developed course registration, capacity validation, and academic management operations.
-- Implemented GPA calculations, grading, attendance, and transcript functionality.
-- Developed course recommendation logic based on prerequisites, course capacity, and credit-hour limits.
-- Integrated the backend with a React and TypeScript frontend.
+- 10+ documented REST endpoints with role-based workflows for students, instructors, and administrators.
+- Course registration with capacity validation, GPA calculation, grading, attendance, and transcripts.
+- Course recommendation logic based on prerequisites, seat capacity, and credit-hour limits.
 
-**Tech Stack:** C++, Drogon Framework, SQLite, React, TypeScript, REST APIs.
+`C++` `Drogon` `SQLite` `React` `TypeScript`
 
 ---
 
 ## Experience
 
-### Adaptive Tech Soft (ATS)
+**Software Engineering Trainee, Adaptive Tech Soft (ATS)** | Oct 2026 - Dec 2026
+Built web application features in Java with JSF and PrimeFaces. Implemented backing beans, a DAO layer, and Oracle CRUD operations through JDBC prepared statements.
 
-**Software Engineering Trainee** | October 2026 – December 2026
-
-- Developed web application features using Java, JSF, PrimeFaces, and XHTML/CSS.
-- Implemented application logic using JSF Backing Beans and database operations through the DAO layer.
-- Implemented Oracle Database CRUD operations using JDBC and prepared statements.
-
-**Software Engineering Intern** | March 2026 – June 2026
-
-- Completed a three-month corporate internship as part of a mandatory university practicum.
-- Applied Oracle SQL and relational database concepts through data retrieval, filtering, joins, and database operations.
+**Software Engineering Intern, Adaptive Tech Soft (ATS)** | Mar 2026 - Jun 2026
+Three-month corporate internship. Worked on Oracle SQL: data retrieval, filtering, joins, and database operations.
 
 ---
 
-## Technical Skills
+## Core Stack
 
-**Programming Languages**
-- C#, Python, Java, TypeScript, SQL, C++
+| Area | Tools |
+| :--- | :--- |
+| Languages | C#, Python, TypeScript, SQL, Java, C++ |
+| Backend | ASP.NET Core, FastAPI, Entity Framework Core, SQLAlchemy, REST APIs |
+| Data | SQL Server, PostgreSQL, SQLite, Oracle |
+| AI | LLM integration, tool calling, structured outputs, human-in-the-loop design |
+| Delivery | Docker, Azure, GitHub Actions, Git, xUnit |
 
-**Backend Development**
-- ASP.NET Core, FastAPI, RESTful APIs, JSF, Entity Framework Core, SQLAlchemy, JDBC, ADO.NET
+---
 
-**AI Engineering**
-- LLM Integration, AI Agents, Tool Calling, Prompt Engineering, Conversation Context Management, Structured AI Outputs, Human-in-the-Loop Workflows
+## Currently Building and Learning
 
-**Frontend Development**
-- React, Next.js, TypeScript, Tailwind CSS, PrimeFaces, XHTML
-
-**Databases**
-- Microsoft SQL Server, PostgreSQL, SQLite, Oracle Database
-
-**Architecture & Design**
-- Clean Architecture, 3-Tier Architecture, Object-Oriented Programming, Layered Architecture, Separation of Concerns
-
-**DevOps & Testing**
-- Docker, Microsoft Azure, GitHub Actions, CI/CD, Git, Postman, Swagger/OpenAPI, xUnit, Python unittest, API and Integration Testing
+- Advanced ASP.NET Core and EF Core, with a focus on authentication, authorization, and testing
+- Retrieval-Augmented Generation (RAG) and vector search for production AI features
 
 ---
 
 ## Education
 
-**Al-Balqa Applied University**
-
-Bachelor of Science in Software Engineering
-
-October 2022 – June 2026
-
----
-
-## Currently Learning
-
-- Advanced ASP.NET Core and Entity Framework Core
-- Backend authentication and authorization patterns
-- Backend testing and software quality practices
-- Production-oriented AI application development
-- Retrieval-Augmented Generation (RAG) and vector search
-
----
-
-## Career Interests
-
-I'm interested in opportunities involving:
-
-- Backend Software Engineering
-- .NET Backend Development
-- Python and FastAPI Development
-- AI Application Engineering
-- Agentic AI and LLM-powered applications
-
-I'm always interested in collaborating on meaningful software projects and learning from experienced engineering teams.
+**B.Sc. Software Engineering**, Al-Balqa Applied University | 2022 - 2026
